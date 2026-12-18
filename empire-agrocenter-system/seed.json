@@ -1,0 +1,324 @@
+[
+{
+"category": "fertilizer",
+"name": "DAP Planting Fertilizer",
+"price": 0,
+"stock": null,
+"img": "dapplus"
+},
+{
+"category": "fertilizer",
+"name": "CAN Top-dress",
+"price": 0,
+"stock": null,
+"img": "can"
+},
+{
+"category": "fertilizer",
+"name": "NPK 17:17:17",
+"price": 0,
+"stock": null,
+"img": "npk"
+},
+{
+"category": "fertilizer",
+"name": "Urea",
+"price": 0,
+"stock": null,
+"img": "urea"
+},
+{
+"category": "fertilizer",
+"name": "Korn-Kali",
+"price": 0,
+"stock": null,
+"img": "korn"
+},
+{
+"category": "fertilizer",
+"name": "DAP Chapa Meli",
+"price": 0,
+"stock": null,
+"img": "chapa"
+},
+{
+"category": "fertilizer",
+"name": "CAN Yara Bela",
+"price": 0,
+"stock": null,
+"img": "yara"
+},
+{
+"category": "fertilizer",
+"name": "Nitrabor",
+"price": 0,
+"stock": null,
+"img": "nitra"
+},
+{
+"category": "fertilizer",
+"name": "Agromaster",
+"price": 0,
+"stock": null,
+"img": "agro"
+},
+{
+"category": "fertilizer",
+"name": "Patentkali",
+"price": 0,
+"stock": null,
+"img": "patent"
+},
+{
+"category": "fertilizer",
+"name": "EpsoTop",
+"price": 0,
+"stock": null,
+"img": "epso"
+},
+{
+"category": "fertilizer",
+"name": "Calcium Nitrate",
+"price": 0,
+"stock": null,
+"img": "calnit"
+},
+{
+"category": "seeds",
+"name": "Hybrid Maize",
+"price": 0,
+"stock": null,
+"img": "maize2"
+},
+{
+"category": "seeds",
+"name": "Beans 1kg - 5kg",
+"price": 0,
+"stock": null,
+"img": "beans"
+},
+{
+"category": "seeds",
+"name": "Sukuma Wiki",
+"price": 0,
+"stock": null,
+"img": "kale"
+},
+{
+"category": "seeds",
+"name": "Peas (Green Deka)",
+"price": 0,
+"stock": null,
+"img": "lucerne"
+},
+{
+"category": "seeds",
+"name": "Carrot Nantes 10g",
+"price": 0,
+"stock": null,
+"img": "carrot1"
+},
+{
+"category": "seeds",
+"name": "Carrot Nantes (Tin)",
+"price": 0,
+"stock": null,
+"img": "carrot2"
+},
+{
+"category": "seeds",
+"name": "Cabbage Copenhagen 10g",
+"price": 0,
+"stock": null,
+"img": "cabbage"
+},
+{
+"category": "seeds",
+"name": "Beetroot Detroit Dark Red",
+"price": 0,
+"stock": null,
+"img": "beet"
+},
+{
+"category": "seeds",
+"name": "Spinach (Swiss Chard Fordhook Giant)",
+"price": 0,
+"stock": null,
+"img": "chard"
+},
+{
+"category": "seeds",
+"name": "Dania (Coriander) 10g",
+"price": 0,
+"stock": null,
+"img": "dania1"
+},
+{
+"category": "seeds",
+"name": "Dania (Coriander) American Long Standing (Tin)",
+"price": 0,
+"stock": null,
+"img": "dania2"
+},
+{
+"category": "seeds",
+"name": "Squash Green Zucchini 10g",
+"price": 0,
+"stock": null,
+"img": "sq1"
+},
+{
+"category": "seeds",
+"name": "Squash Dark Green Zucchini 25g",
+"price": 0,
+"stock": null,
+"img": "sq2"
+},
+{
+"category": "seeds",
+"name": "Squash Green Zucchini (Tin)",
+"price": 0,
+"stock": null,
+"img": "sq3"
+},
+{
+"category": "seeds",
+"name": "Cucumber Super Marketer (Tin)",
+"price": 0,
+"stock": null,
+"img": "cuc"
+},
+{
+"category": "seeds",
+"name": "Black Nightshade (Managu)",
+"price": 0,
+"stock": null,
+"img": "managu"
+},
+{
+"category": "seeds",
+"name": "Spider Plant (Saga)",
+"price": 0,
+"stock": null,
+"img": "saga"
+},
+{
+"category": "seeds",
+"name": "Radish Mino Early 10g",
+"price": 0,
+"stock": null,
+"img": "radish"
+},
+{
+"category": "seeds",
+"name": "Sunflower Hysun 33",
+"price": 0,
+"stock": null,
+"img": "sun"
+},
+{
+"category": "seeds",
+"name": "Chelelang (Beans)",
+"price": 0,
+"stock": null,
+"img": "chele"
+},
+{
+"category": "feeds",
+"name": "Dairy Meal 70kg (Joymax)",
+"price": 0,
+"stock": null,
+"img": "dairy"
+},
+{
+"category": "feeds",
+"name": "Layers Mash (Unga) 50kg",
+"price": 0,
+"stock": null,
+"img": "layers"
+},
+{
+"category": "feeds",
+"name": "Chick Mash 50kg",
+"price": 0,
+"stock": null,
+"img": "chick"
+},
+{
+"category": "feeds",
+"name": "Pig Finisher 50kg",
+"price": 0,
+"stock": null,
+"img": "pig"
+},
+{
+"category": "feeds",
+"name": "Starter Crumbs",
+"price": 0,
+"stock": null,
+"img": "crumbs"
+},
+{
+"category": "feeds",
+"name": "Mineral Lick Block (For Maziwa, Joto, Dry cow, Ndama)",
+"price": 0,
+"stock": null,
+"img": "lick"
+},
+{
+"category": "feeds",
+"name": "Dog Meal 10kg",
+"price": 0,
+"stock": null,
+"img": "dog"
+},
+{
+"category": "feeds",
+"name": "Kienyeji Mash",
+"price": 0,
+"stock": null,
+"img": "mash"
+},
+{
+"category": "advice",
+"name": "Herbicide (Weed Killer) 1L",
+"price": 0,
+"stock": null,
+"img": "shelf1"
+},
+{
+"category": "advice",
+"name": "Fungicide Mancozeb 1kg",
+"price": 0,
+"stock": null,
+"img": "shelf2"
+},
+{
+"category": "advice",
+"name": "Insecticide 250ml",
+"price": 0,
+"stock": null,
+"img": "sachets"
+},
+{
+"category": "advice",
+"name": "Foliar Booster 1L",
+"price": 0,
+"stock": null,
+"img": "shelf3"
+},
+{
+"category": "advice",
+"name": "Acaricide (Tick Control) 1L",
+"price": 0,
+"stock": null,
+"img": "shelf1"
+},
+{
+"category": "advice",
+"name": "Seed Dressing 100g",
+"price": 0,
+"stock": null,
+"img": "shelf2"
+}
+]
